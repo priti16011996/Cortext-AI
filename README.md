@@ -9,7 +9,33 @@ Powered by LangChain, LangGraph, and Retrieval-Augmented Generation (RAG), Corte
 From generating and previewing code to performing real-time web searches, creating PDFs, and generating PowerPoint presentations, Cortext AI brings multiple AI capabilities together in one platform.
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab133baa-eb25-4fcd-95fe-b4daff041360" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7979fe77-40dc-47a5-9e2e-24957eb7146a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/91bfb7c3-58df-4098-9d64-82a794e07cdb" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b43e0ac-33c6-44a1-a6c2-dcc5a1f6d138" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/319a1a40-b182-4c3e-9470-36c38c0f78e1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5efbb062-ce03-4da3-963a-461fbfbf0159" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/637e3b8c-3853-49a3-9b91-3979889499df" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e26a476-c995-4ecd-9611-91861c9e5881" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/80a5f365-01e4-41b3-a2d3-75f3b15af87a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30f820f7-4299-4883-a81a-2ab326fd4b02" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7306bf01-5d1d-42ee-b186-74b7a1aa8ab4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5b72f95e-83e2-4155-9d85-de0ba5906dd7" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dec5e5bb-148b-45bb-a10f-2c017afc73b4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c038f3cc-b35d-45ff-8d37-3cbdafdc9f1c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6621b38a-00c9-4d12-9ad0-acd3f3f00391" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/156079b2-c0ad-4491-9d9f-d8f0f8ce124a" />
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/12a246a9-9e37-4f9d-a060-1170d699a613" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/989c7eff-a47c-45bb-9418-d272da2ff53c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d5321e71-98a8-473c-9651-70c08a75a3a0" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75cacc5b-16e0-4127-96a8-342b2716ac3f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a344fe18-d62a-4cc6-9002-1f3ffc0b0ed4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc1acca4-92a1-4061-9756-05ee1757553a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de06cdf8-71fd-4587-8a89-685039930f24" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ba71889-0a22-414d-83d0-56c7162a5b86" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5be8ac19-4bee-4274-9d0a-df1bbde69fc5" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/558424b5-e7e4-47bc-84c1-12d7b1baa330" />
 ## ✨ Key Features
 
 ### 🤖 1. Multi-Agent AI System
@@ -513,33 +539,7 @@ The platform is designed for containerized cloud deployment.
 - Advanced usage analytics and billing dashboards.
 
 ---
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab133baa-eb25-4fcd-95fe-b4daff041360" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7979fe77-40dc-47a5-9e2e-24957eb7146a" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/91bfb7c3-58df-4098-9d64-82a794e07cdb" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b43e0ac-33c6-44a1-a6c2-dcc5a1f6d138" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/319a1a40-b182-4c3e-9470-36c38c0f78e1" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5efbb062-ce03-4da3-963a-461fbfbf0159" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/637e3b8c-3853-49a3-9b91-3979889499df" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e26a476-c995-4ecd-9611-91861c9e5881" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/80a5f365-01e4-41b3-a2d3-75f3b15af87a" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30f820f7-4299-4883-a81a-2ab326fd4b02" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7306bf01-5d1d-42ee-b186-74b7a1aa8ab4" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5b72f95e-83e2-4155-9d85-de0ba5906dd7" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dec5e5bb-148b-45bb-a10f-2c017afc73b4" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c038f3cc-b35d-45ff-8d37-3cbdafdc9f1c" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6621b38a-00c9-4d12-9ad0-acd3f3f00391" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/156079b2-c0ad-4491-9d9f-d8f0f8ce124a" />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/12a246a9-9e37-4f9d-a060-1170d699a613" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/989c7eff-a47c-45bb-9418-d272da2ff53c" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d5321e71-98a8-473c-9651-70c08a75a3a0" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75cacc5b-16e0-4127-96a8-342b2716ac3f" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a344fe18-d62a-4cc6-9002-1f3ffc0b0ed4" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc1acca4-92a1-4061-9756-05ee1757553a" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de06cdf8-71fd-4587-8a89-685039930f24" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ba71889-0a22-414d-83d0-56c7162a5b86" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5be8ac19-4bee-4274-9d0a-df1bbde69fc5" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/558424b5-e7e4-47bc-84c1-12d7b1baa330" />
 
 
 
