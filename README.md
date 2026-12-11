@@ -539,6 +539,8 @@ The platform is designed for containerized cloud deployment.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de06cdf8-71fd-4587-8a89-685039930f24" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ba71889-0a22-414d-83d0-56c7162a5b86" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5be8ac19-4bee-4274-9d0a-df1bbde69fc5" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/558424b5-e7e4-47bc-84c1-12d7b1baa330" />
+
 
 
 ## 👩‍💻 Author
