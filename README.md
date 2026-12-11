@@ -527,15 +527,18 @@ The platform is designed for containerized cloud deployment.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5b72f95e-83e2-4155-9d85-de0ba5906dd7" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dec5e5bb-148b-45bb-a10f-2c017afc73b4" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c038f3cc-b35d-45ff-8d37-3cbdafdc9f1c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6621b38a-00c9-4d12-9ad0-acd3f3f00391" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/156079b2-c0ad-4491-9d9f-d8f0f8ce124a" />
 
-
-
-
-
-
-
-
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/12a246a9-9e37-4f9d-a060-1170d699a613" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/989c7eff-a47c-45bb-9418-d272da2ff53c" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d5321e71-98a8-473c-9651-70c08a75a3a0" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75cacc5b-16e0-4127-96a8-342b2716ac3f" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a344fe18-d62a-4cc6-9002-1f3ffc0b0ed4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dc1acca4-92a1-4061-9756-05ee1757553a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de06cdf8-71fd-4587-8a89-685039930f24" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6ba71889-0a22-414d-83d0-56c7162a5b86" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5be8ac19-4bee-4274-9d0a-df1bbde69fc5" />
 
 
 ## 👩‍💻 Author
