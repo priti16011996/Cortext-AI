@@ -513,6 +513,30 @@ The platform is designed for containerized cloud deployment.
 - Advanced usage analytics and billing dashboards.
 
 ---
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ab133baa-eb25-4fcd-95fe-b4daff041360" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7979fe77-40dc-47a5-9e2e-24957eb7146a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/91bfb7c3-58df-4098-9d64-82a794e07cdb" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b43e0ac-33c6-44a1-a6c2-dcc5a1f6d138" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/319a1a40-b182-4c3e-9470-36c38c0f78e1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5efbb062-ce03-4da3-963a-461fbfbf0159" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/637e3b8c-3853-49a3-9b91-3979889499df" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8e26a476-c995-4ecd-9611-91861c9e5881" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/80a5f365-01e4-41b3-a2d3-75f3b15af87a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30f820f7-4299-4883-a81a-2ab326fd4b02" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7306bf01-5d1d-42ee-b186-74b7a1aa8ab4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5b72f95e-83e2-4155-9d85-de0ba5906dd7" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dec5e5bb-148b-45bb-a10f-2c017afc73b4" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c038f3cc-b35d-45ff-8d37-3cbdafdc9f1c" />
+
+
+
+
+
+
+
+
+
+
 
 ## 👩‍💻 Author
 
